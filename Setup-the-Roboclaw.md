@@ -21,7 +21,8 @@ You will need to:
 For the next steps you can either load our configuration for a roboclaw 2x30A for a Pioneer 2DX or do your own setup.
 
 ### Loading config and tuning
-1. Go to _File->Load Settings_: ![](graphics/motion_studio_tutorial/load_config.png)
+1. Go to _File->Load Settings_: 
+![](graphics/motion_studio_tutorial/load_config.png)
 2. Go to where you cloned the SwarmUS-ROS repo. Then go to SwarmUS-ROS/src/swarmus_pioneer/config. You should see 2 config files:
 ![](graphics/motion_studio_tutorial/load_config_file.png)
 
