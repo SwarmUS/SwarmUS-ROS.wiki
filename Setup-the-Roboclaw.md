@@ -18,7 +18,7 @@ You will need to:
 5. Update the firmware if needed:
 ![](graphics/motion_studio_tutorial/main_page_firmware_update.png)
 
-For the next step you can either load our configuration for a roboclaw 2x30A for a Pioneer 2DX or do your own setup.
+For the next steps you can either load our configuration for a roboclaw 2x30A for a Pioneer 2DX or do your own setup.
 
 ### Loading config and tuning
 1. Go to _File->Load Settings_: ![](graphics/motion_studio_tutorial/load_config.png)
