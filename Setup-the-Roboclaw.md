@@ -10,7 +10,7 @@ You will need to:
 - A power source to power the Roboclaw via the main voltage terminals or the logic voltage pins. See the [datasheet](https://downloads.basicmicro.com/docs/roboclaw_datasheet_2x30A.pdf) for the connection and the voltage level
 
 ## Setup
-1. If the setup is made while the roboclaw is controlling real actuators, safety measures should be take to ensure that the robot can't do any harm if the motors are set to full speed (ex: putting a wheeled robot on a stand so the wheels won't touch the ground).
+1. If the setup is made while the roboclaw is controlling real actuators, safety measures should be taken to ensure that the robot can't do any harm if the motors are set to full speed (ex: putting a wheeled robot on a stand so the wheels won't touch the ground).
 2.Connect the power to the Roboclaw. A green LED should light up to indicate that it's powered. If a red LED is light up, look at the error definition in the [Roboclaw user manual](https://downloads.basicmicro.com/docs/roboclaw_user_manual.pdf) in the **Status LEDs** section.
 3. Connect the USB cable from the roboclaw to the computer
 4. Launch BasicMicroMotionStudio and connect to the roboclaw buy clicking on the "Connect Selected Uni"button. You should see the following page:
