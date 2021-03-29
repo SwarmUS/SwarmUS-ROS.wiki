@@ -29,16 +29,16 @@ The two configs have the same general settings for the serial communication, bat
 
 3. You should see the following settings in General Settings:
 ![](graphics/motion_studio_tutorial/general_settings.png)
-**baudrate**: Match the serial communication baudrate set in ROS
-**Timeout**: Time after which the motor will stop if no serial messages are received
+- **baudrate**: Match the serial communication baudrate set in ROS
+- **Timeout**: Time after which the motor will stop if no serial messages are received
 
-**Main Battery (Max and Min)**: Input voltage at which the motor controller will try to brake the motor and let them go into freewheels. Set to +2V over the max voltage and -2V below the minimum operating voltage of our battery (recommendation from the Roboclaw manual). 
-**Logic Battery (Max and Min)**: Not used but set anyway to 5V (min limit) and 14V (max limit) which is around +2V the max voltage of our battery.
+- **Main Battery (Max and Min)**: Input voltage at which the motor controller will try to brake the motor and let them go into freewheels. Set to +2V over the max voltage and -2V below the minimum operating voltage of our battery (recommendation from the Roboclaw manual). 
+- **Logic Battery (Max and Min)**: Not used but set anyway to 5V (min limit) and 14V (max limit) which is around +2V the max voltage of our battery.
 
-**Max Current**: Set below the stall current of our motors (17A) and set below our main fuse divided by 2 (25A/2=12.5A).
-**Default Speed**: Not used directly since its used for position control and for RC and analog control mode. Set to a speed of 0.3 m/s with a Pioneer 2DX
-**Default Accel and Decel**: Not used directly since its used for RC, Analog and commands without Accel and Deccel arguments. Our ROS roboclaw drivers sends speed and accel commands so this parameter is not overwritten. Set to have a 0.3 m/s^2 based on the User manual.
-**Encoder 2 Mode": Invert it since our electrical harness is connected has such.
+- **Max Current**: Set below the stall current of our motors (17A) and set below our main fuse divided by 2 (25A/2=12.5A).
+- **Default Speed**: Not used directly since its used for position control and for RC and analog control mode. Set to a speed of 0.3 m/s with a Pioneer 2DX
+- **Default Accel and Decel**: Not used directly since its used for RC, Analog and commands without Accel and Deccel arguments. Our ROS roboclaw drivers sends speed and accel commands so this parameter is not overwritten. Set to have a 0.3 m/s^2 based on the User manual.
+- **Encoder 2 Mode": Invert it since our electrical harness is connected has such.
 
 4.You should see the following settings in Velocity Settings:
 ![](graphics/motion_studio_tutorial/velocity_settings.png)
