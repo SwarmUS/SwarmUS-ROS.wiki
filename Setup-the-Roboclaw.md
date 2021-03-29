@@ -20,7 +20,7 @@ You will need to:
 
 For the next step you can either load our configuration for a roboclaw 2x30A for a Pioneer 2DX or do your own setup.
 
-### Loading config
+### Loading config and tuning
 1. Go to _File->Load Settings_: ![](graphics/motion_studio_tutorial/load_config.png)
 2. Go to where you cloned the SwarmUS-ROS repo. Then go to SwarmUS-ROS/src/swarmus_pioneer/config. You should see 2 config files:
 ![](graphics/motion_studio_tutorial/load_config_file.png)
@@ -38,7 +38,8 @@ The two configs have the same general settings for the serial communication, bat
 - **Max Current**: Set below the stall current of our motors (17A) and set below our main fuse divided by 2 (25A/2=12.5A).
 - **Default Speed**: Not used directly since its used for position control and for RC and analog control mode. Set to a speed of 0.3 m/s with a Pioneer 2DX
 - **Default Accel and Decel**: Not used directly since its used for RC, Analog and commands without Accel and Deccel arguments. Our ROS roboclaw drivers sends speed and accel commands so this parameter is not overwritten. Set to have a 0.3 m/s^2 based on the User manual.
-- **Encoder 2 Mode": Invert it since our electrical harness is connected has such.
+- **Encoder 2 Mode**: Invert it since our electrical harness is connected has such.
 
 4.You should see the following settings in Velocity Settings:
 ![](graphics/motion_studio_tutorial/velocity_settings.png)
+The PID was tuned with a fully charge battery and with the "Tune M1" and "Tune M2" command. This tuning should be done for each robot to have a better control loop for each systems.
