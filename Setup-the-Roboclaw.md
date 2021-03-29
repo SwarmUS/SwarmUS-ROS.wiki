@@ -25,6 +25,8 @@ For the next steps you can either load our configuration for a roboclaw 2x30A fo
 
 
 ![](graphics/motion_studio_tutorial/load_config.png)
+
+
 2. Go to where you cloned the SwarmUS-ROS repo. Then go to SwarmUS-ROS/src/swarmus_pioneer/config. You should see 2 config files:
 ![](graphics/motion_studio_tutorial/load_config_file.png)
 
