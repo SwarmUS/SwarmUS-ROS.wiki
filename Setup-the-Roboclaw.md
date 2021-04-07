@@ -75,9 +75,9 @@ You will need to:
 
 1. Verify that you have the following directory `/boot/firmware/overlay` and that you can run the following command `dtoverlay -a`. If not, libraspberrypi-bin might not be installed. 
 
-2. Open an text editing tool to modify `/boot/firmware/usercfg.txt` as super user (Ex: `sudo nano /boot/firmware/usercfg.txt`)
+2. Open a text editing tool to modify `/boot/firmware/usercfg.txt` as super user: `sudo nano /boot/firmware/usercfg.txt`
 
-3. The next step is to activate another UART  than the default UART on Pin 14 and 15 since its a mini-UART ([link](https://www.raspberrypi.org/forums/viewtopic.php?t=244827) to Pi's UARTs). For our robot we took the UART2. So you need to tell the firmware to activate the UART2's pins by adding the following line in the ` usercfg.txt` :
+3. The next step is to activate another UART  than the default UART on pins 14 and 15 since it's a mini-UART ([link](https://www.raspberrypi.org/forums/viewtopic.php?t=244827) to Pi's UARTs). For our robot we took the UART2. So you need to tell the firmware to activate the UART2's pins by adding the following line in the ` usercfg.txt` :
 
    ` dtoverlay=uart2` 
 
@@ -85,12 +85,12 @@ You will need to:
 
 5. Since the roboclaw node connects to the device `/dev/roboclaw` an additional Udev rule should be added to create a symbolic link between `ttyAMA1` and `roboclaw`. 
 
-   1. Create a new rules with:  `sudo /etc/udev/rules.d/41-roboclaw_uart.rules` 
+   1. Create a new rule with:  `sudo /etc/udev/rules.d/41-roboclaw_uart.rules` 
    2. Add the following line in the new rule: `KERNEL=="ttyAMA1", SYMLINK+="roboclaw" MODE="0666"`
 
 6. Reboot the Pi
 
-7. After reboot, run `ls -l /dev/roboclaw` and you should the symbolic link as follows:
+7. After reboot, run `ls -l /dev/roboclaw` and you should the symbolic see link as follows:
 
    `lrwxrwxrwx 1 root root 7 Apr  1  2020 /dev/roboclaw -> ttyAMA1` 
 
